@@ -1,0 +1,6 @@
+{
+  "name": "مستنداتي — ستوديو المستندات المحمول",
+  "description": "تطبيق ويب تقدمي (PWA) متكامل لمسح المستندات ضوئياً وتعديل ملفات PDF و Word والتوقيع الإلكتروني والتحويل بين الصيغ.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

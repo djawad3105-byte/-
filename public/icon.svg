@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A56DB"/>
+      <stop offset="100%" stop-color="#0F3A96"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="140" y1="96" x2="372" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8EFFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M156 108C156 96.9543 164.954 88 176 88H298L376 166V404C376 415.046 367.046 424 356 424H176C164.954 424 156 415.046 156 404V108Z" fill="url(#sheet)"/>
+  <path d="M298 88L376 166H318C306.954 166 298 157.046 298 146V88Z" fill="#93C5FD"/>
+  <rect x="194" y="206" width="144" height="16" rx="8" fill="#1A56DB" fill-opacity="0.22"/>
+  <rect x="194" y="242" width="112" height="16" rx="8" fill="#1A56DB" fill-opacity="0.22"/>
+  <path d="M196 344C214 316 232 316 244 338C254 356 270 318 286 322C300 326 306 348 334 336" stroke="#1A56DB" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="344" cy="364" r="44" fill="#0EA5E9"/>
+  <path d="M326 364L339 377L365 351" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
